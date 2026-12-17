@@ -1,0 +1,5 @@
+﻿scenes/
+*.mp4
+client_secret.json
+token.json
+
